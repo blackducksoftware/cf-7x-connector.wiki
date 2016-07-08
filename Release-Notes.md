@@ -1,3 +1,10 @@
+## Version 1.5.1
+
+* CodeTreeHelper fix to methods that get pending ID counts
+* ComponentManager: cache: placed size limit and expiration time
+* ComponentManager: Ability to populate component cache from catalog
+* RequestManager: added a caching mechanism for vulnerabilities (key: requestId)
+
 ## Version 1.5.0
 
 * Upgrade to CodeCenter SDK 7.1.2
