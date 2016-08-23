@@ -1,3 +1,7 @@
+## Version 1.5.2
+
+* Replaced EProperties with Apache Commons Configuration
+
 ## Version 1.5.1
 
 * CodeTreeHelper fix to methods that get pending ID counts
